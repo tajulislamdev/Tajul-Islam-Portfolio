@@ -42,11 +42,11 @@
       <!-- SOCIAL LINKS -->
       <div class="flex gap-4">
         <a href="https://github.com/tajulislamdev" target="_blank" title="GitHub" class="hover:scale-110">
-          <img src="https://tailwindflex.com/public/images/icons/github.svg" alt="GitHub" class="w-6 h-6">
+          <img src="public/images/github-mark-white.png" alt="GitHub" class="w-6 h-6">
         </a>
         <a href="https://linkedin.com/in/tajul-islam-b4803a378" target="_blank" title="LinkedIn"
           class="hover:scale-110">
-          <img src="https://tailwindflex.com/public/images/icons/linkedin.png" alt="LinkedIn" class="w-6 h-6">
+          <img src="public/images/linkedIn.png" alt="LinkedIn" class="w-6 h-6 ">
         </a>
       </div>
 
@@ -61,7 +61,8 @@
   </nav>
 
   <!-- MOBILE NAV LINKS -->
-  <ul class="absolute top-[4rem] right-0 text-white flex-col hidden lg:hidden w-48 shadow-lg" id="mobile-nav">
+  <ul class="fixed top-20 right-0 text-white flex-col hidden lg:hidden w-48 shadow-lg z-50" id="mobile-nav">
+
     <li class="h-20 bg-[#003347] hover:bg-[#003347]/80"><a href="#home" class="flex items-center h-full px-6">Home</a>
     </li>
     <li class="h-20 bg-[#003347] hover:bg-[#003347]/80"><a href="#about" class="flex items-center h-full px-6">About</a>
@@ -87,7 +88,7 @@
         </a>
       </div>
 
-      <img src="public/images/hero.jpg" alt="hero"
+      <img src="public/images/hero-1.jpg" alt="hero"
         class="w-full max-w-sm mx-auto mt-4 rounded-full transition-all hover:scale-105">
     </div>
   </div>
@@ -128,7 +129,7 @@
         <div class="p-4 bg-gray-800 rounded-xl hover:scale-105 hover:bg-gray-600 transition">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
             class="w-12 h-12 mx-auto mb-2" alt="CSS">
-          <span class="text-gray-300">CSS3</span>
+          <span class="text-gray-300">CSS</span>
         </div>
         <div class="p-4 bg-gray-800 rounded-xl hover:scale-105 hover:bg-gray-600 transition">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
@@ -145,15 +146,19 @@
             class="w-12 h-12 mx-auto mb-2" alt="Tailwind">
           <span class="text-gray-300">TailwindCSS</span>
         </div>
-        <div class="p-4 bg-gray-800 rounded-xl hover:scale-105 hover:bg-gray-600 transition">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
-            class="w-12 h-12 mx-auto mb-2" alt="Node">
-          <span class="text-gray-300">Node.js</span>
-        </div>
+
         <div class="p-4 bg-gray-800 rounded-xl hover:scale-105 hover:bg-gray-600 transition">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
             class="w-12 h-12 mx-auto mb-2" alt="Git">
           <span class="text-gray-300">Git</span>
+        </div>
+        <div class="p-4 bg-gray-800 rounded-xl hover:scale-105 hover:bg-gray-600 transition">
+          <img src="public/images/github-mark-white.png" class="w-12 h-12 mx-auto mb-2" alt="Git">
+          <span class="text-gray-300">GitHub</span>
+        </div>
+        <div class="p-4 bg-gray-800 rounded-xl hover:scale-105 hover:bg-gray-600 transition">
+          <img src="public/images/bootstrap.png" class="w-12 h-12 mx-auto mb-2" alt="Git">
+          <span class="text-gray-300">Bootstrap</span>
         </div>
       </div>
     </div>
@@ -177,7 +182,7 @@
       </div>
       <div class="shadow-xl rounded-2xl p-10 border mb-4">
         <div class="flex flex-col md:flex-row items-center bg-white shadow-lg rounded-2xl p-6 gap-6 max-w-2xl mx-auto">
-          <div class="flex-shrink-0"> <img src="public/education/education-2.jpg" alt="Education"
+          <div class="flex-shrink-0"> <img src="public/education/educaion-2.jpg" alt="Education"
               class="w-36 h-36 object-cover rounded-2xl border border-gray-200"> </div>
           <div>
             <h1 class="font-extrabold text-md md:text-3xl text-gray-800"> Diploma in English & Computer Tachnology </h1>
@@ -226,7 +231,7 @@
     <div class="container mx-auto py-8 px-4">
       <div class="flex flex-wrap justify-start items-start gap-8">
         <div class="w-full sm:w-auto lg:flex-1 ml-0 lg:ml-20"> <a href="/" class="block mb-4">
-            <tspan x="0" y="50" class="text-2xl font-medium">Tajul Islam Portfolio</tspan>
+            <tspan x="0" y="50" class="text-2xl font-medium text-white">Tajul Islam Portfolio</tspan>
           </a>
           <p class="text-sm md:text-base text-gray-200 leading-relaxed"> Thank you for visiting my personal portfolio
             website. You can <span class="text-amber-600 font-semibold">connect with me on social media</span> to stay
@@ -278,8 +283,13 @@
     </div>
   </footer>
 
+  <script src="src/js/script.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
-  <script src="js/script.js"></script>
+
+
 </body>
+<script src="src/js/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+
 
 </html>
